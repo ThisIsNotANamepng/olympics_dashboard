@@ -1,0 +1,11 @@
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Sweden", 10663864, 113, "Sam", 1, 2, 3, 6, 603715220000, "Sam.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Denmark", 6023286, 43, "Jonah", 1, 2, 3, 6, 424524720000, "Jonah.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Austria", 9200000, 120, "Grandpa", 1, 2, 3, 6, 534790720000, "George.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Switzerland", 9245968, 177, "Greg", 1, 2, 3, 6, 936564200000, "Greg.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Finland", 5705554, 101, "Dave", 1, 2, 3, 6, 298696960000, "David.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Germany", 82619736, 184, "Jen", 1, 2, 3, 6, 4685592580000, "Jen.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("China", 1414270128, 125, "Jack", 1, 2, 3, 6, 18743803170000, "Jack.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Canada", 40340732, 206, "Nona", 1, 2, 3, 6, 2243636830000, "Mary.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Norway", 5826597, 83, "Leann", 1, 2, 3, 6, 483592650000, "Leann.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("Great Britain", 69281437, 53, "Laura", 1, 1, 1, 1, 4255000000000, "Laura.jpg");
+insert into countries(country, population, athletes, person, gold, silver, bronze, total, gdp, image_path) VALUES("France", 68606000, 155, "Sean", 1, 1, 1, 1, 3560000000000, "Sean.jpg");
